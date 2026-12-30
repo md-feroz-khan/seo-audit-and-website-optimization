@@ -1,4 +1,4 @@
-# LeadNest CRM – SEO Research Project
+# LeadNest-CRM-SEO-Research/Keyword-Research-Visuals/README.md
 
 ## Project Overview
 An independent SEO demonstration project for a fictional CRM product named LeadNest CRM.
