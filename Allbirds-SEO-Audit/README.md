@@ -23,6 +23,9 @@ The audit identified opportunities related to:
 - Google PageSpeed Insights
 - SEO Audit Research
 
+## Supporting Materials
+- [Visual Evidence](Visual-Evidence/)
+
 ## Project Type
 Independent Demonstration Project
 
