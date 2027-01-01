@@ -27,6 +27,7 @@ This is the complete static website folder for Netlify. Deploy the contents of t
 - `Feroz_Khan_Portfolio.pdf`
 - `LeadNest-CRM-SEO-Research/` with 3 infographics, research PDF and source pack ZIP
 - `assets/` with portfolio banner and Allbirds diagnostic charts
+- `certificates/` with supplied IT, online-course and job-simulation certificate images plus the original Word source documents
 - `google4155fd6d87e59dcc.html` and `BingSiteAuth.xml` verification files
 - `robots.txt` and `sitemap.xml`
 
@@ -36,7 +37,7 @@ Existing Google Tag Manager container and GA4 configuration are preserved. Micro
 
 ## Accuracy notes
 
-Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate entries remain preliminary until original credentials are checked.
+Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate images are supplied evidence; credential IDs and verification URLs are not shown unless provided and verified. The vaccination record is not part of the public website gallery.
 
 ## Deploy
 
