@@ -1,0 +1,48 @@
+name: Build Netlify deployment package
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'certificates/**'
+      - 'LeadNest-CRM-SEO-Research/**'
+      - '*.pdf'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - 'BingSiteAuth.xml'
+      - 'google4155fd6d87e59dcc.html'
+      - '.github/workflows/build-netlify-artifact.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+      - name: Assemble public website package
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p deploy
+          cp index.html robots.txt sitemap.xml BingSiteAuth.xml google4155fd6d87e59dcc.html deploy/
+          cp -a assets LeadNest-CRM-SEO-Research certificates deploy/
+          cp -a Allbirds_SEO_Audit_Case_Study.pdf Allbirds_SEO_Audit_Visual_Evidence_Pack.pdf Feroz_Khan_Portfolio.pdf OnPage_Content_Optimization_Report_Dec_2026.pdf deploy/
+          # Do not publish editable source documents or the vaccination record.
+          find deploy/certificates -type f \( -iname '*.docx' -o -iname 'README.md' \) -delete
+          find deploy/certificates -type f -iname '*vaccin*' -delete
+          (cd deploy && zip -qr ../portfolio-netlify-deploy.zip .)
+          unzip -t portfolio-netlify-deploy.zip
+      - name: Upload deployment ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-netlify-deploy
+          path: portfolio-netlify-deploy.zip
+          if-no-files-found: error
+          retention-days: 30
