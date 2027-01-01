@@ -1,24 +1,24 @@
-# Allbirds SEO Audit Case Study
+# Allbirds SEO Audit — Independent Demonstration Case Study
 
 ## Project Overview
 
-An independent SEO audit and website performance analysis project documenting technical SEO observations and performance optimization opportunities.
+An independent website performance and SEO audit prepared as a portfolio demonstration. This is **not** an official Allbirds engagement, and no relationship with Allbirds is implied.
 
-The purpose of this case study is to demonstrate an evidence-led audit process: recording a Lighthouse assessment, identifying observed issues, and outlining practical recommendations. It does not represent work commissioned by Allbirds.
+The case study demonstrates how to record a baseline Lighthouse assessment, interpret observed issues, prioritize technical opportunities, and define a repeatable validation process.
 
-## Audit Summary
+## Audit Context
 
 | Audit detail | Recorded value |
 |---|---|
 | Audit date | 4 December 2026 |
 | Audit time | 2:56 PM (GMT+6) |
-| Tool version | Google Lighthouse 13.6.0 |
+| Lighthouse version | 13.6.0 |
 | Device profile | Moto G Power |
 | Network profile | Slow 4G |
 
-### Lighthouse scores
+### Lighthouse baseline
 
-| Category | Score |
+| Category | Recorded score |
 |---|---:|
 | Performance | 42 |
 | Accessibility | 95 |
@@ -27,62 +27,64 @@ The purpose of this case study is to demonstrate an evidence-led audit process: 
 
 ### Recorded performance metrics
 
-- Largest Contentful Paint (LCP): 20.3 seconds
-- Total Blocking Time (TBT): 1,470 milliseconds
+| Metric | Recorded value |
+|---|---:|
+| Largest Contentful Paint (LCP) | 20.3 seconds |
+| Total Blocking Time (TBT) | 1,470 milliseconds |
 
-These values describe the recorded audit run and should be interpreted in the context of its device and network simulation.
+These are values from one recorded test run under the device and network conditions above. They are not a guarantee of the experience for every user or device.
 
-## Key Findings
+## Key Observations
 
-The recorded review highlighted the following areas for investigation:
+1. **Largest Contentful Paint:** The recorded LCP was 20.3 seconds. The main content/hero area was identified as a priority for investigation.
+2. **Image delivery:** The hero image and image optimization were identified as opportunities for review.
+3. **JavaScript execution:** Unused JavaScript was identified as an optimization opportunity.
+4. **Third-party scripts:** Third-party loading and execution were identified for review.
+5. **Other Lighthouse categories:** Accessibility, Best Practices, and SEO scores were recorded separately; the score alone does not establish that every page or user journey is issue-free.
 
-- **Largest Contentful Paint:** The recorded LCP was 20.3 seconds, indicating that the main page content took a long time to render in this test.
-- **Hero image and image delivery:** The hero image and image optimization were identified as areas to review.
-- **JavaScript:** Unused JavaScript was identified as an optimization opportunity.
-- **Third-party scripts:** Third-party script loading was identified for review because it can affect page loading and execution.
+## Prioritized Recommendations
 
-The findings above are observations from the recorded assessment, not claims that the issues have since been fixed.
+| Priority | Area | Recommended investigation/action | Validation |
+|---|---|---|---|
+| High | LCP / hero asset | Identify the exact LCP element; review image dimensions, compression, format, and loading priority | Repeat Lighthouse and inspect LCP element |
+| High | Image delivery | Serve appropriately sized responsive images and avoid oversized assets | Compare transferred image bytes and visual quality |
+| High | JavaScript | Identify unused/non-critical bundles and defer or reduce only where safe | Compare TBT and main-thread activity |
+| Medium | Third-party scripts | Inventory scripts and assess business necessity and loading impact | Test with comparable conditions and script diagnostics |
+| Medium | Repeatability | Run repeat tests using the same device/network profile | Record multiple runs and compare consistently |
 
-## Recommended Actions
+Recommendations are not evidence of implementation. No fixes or post-change performance gains are claimed in this case study.
 
-The following are recommendations only; implementation and post-change validation have not been claimed.
+## Method and Reproduction Notes
 
-1. **Prioritize the LCP element:** Inspect the hero/LCP image and its loading priority. Optimize its dimensions and file size, and use an appropriately sized modern image format where supported.
-2. **Improve image delivery:** Provide responsive image sizes and avoid transferring unnecessarily large image files.
-3. **Review JavaScript usage:** Identify unused or non-critical JavaScript and consider removing, reducing, or deferring it where safe.
-4. **Audit third-party scripts:** Review whether each third-party script is necessary and whether non-critical scripts can be delayed.
-5. **Re-test after changes:** Repeat Lighthouse tests under comparable conditions and compare the results before reporting any improvement.
+1. Record the tested page URL and exact test date/time.
+2. Record Lighthouse version, device profile, and network profile.
+3. Save the full Lighthouse report and screenshots of the score summary and relevant diagnostics.
+4. Identify the LCP element and supporting diagnostics before selecting a fix.
+5. Make one controlled change at a time.
+6. Repeat the test under comparable conditions and retain before/after reports.
+7. Report any improvement only when supported by the saved results.
 
-## Audit Scope
+## Scope and Limitations
 
-- Website performance assessment
-- Lighthouse score and metric review
-- Core Web Vitals-related observation (including LCP)
-- Image delivery and optimization opportunities
-- JavaScript optimization opportunities
-- Third-party script review
-- Technical SEO assessment
-
-## Tools Referenced
-
-- Google Lighthouse
-- Google PageSpeed Insights
-- SEO audit research
+- This write-up is based on the audit values and observations already recorded for this demonstration.
+- The complete original Lighthouse report and visual evidence have not yet been attached to this repository.
+- The page URL, detailed diagnostic tables, and exact script/image request evidence should be added from the original report before this case study is treated as fully evidenced.
+- No implementation, ranking change, traffic growth, conversion improvement, or client result is claimed.
 
 ## Supporting Evidence
 
 - [Visual Evidence folder](Visual-Evidence/)
-- [Evidence Index and upload checklist](Visual-Evidence/EVIDENCE-INDEX.md)
+- [Evidence index and upload checklist](Visual-Evidence/EVIDENCE-INDEX.md)
 
-The evidence index identifies the supporting screenshots and audit files intended for upload. Items marked as awaiting upload are not yet included in this repository.
+The evidence index is a checklist, not a substitute for the original screenshots or report. Items awaiting upload remain outstanding.
 
-## Project Type and Disclosure
+## Project Classification
 
-**Independent demonstration project.** This is not an official Allbirds client engagement. The audit observations and recommendations are presented for portfolio demonstration. No implementation or verified performance improvement is claimed.
+**Independent demonstration project — not client work.**
 
 ## Author
 
 **Md. Feroz Khan**  
-Digital Marketer & SEO Specialist
+Digital Marketing & SEO Specialist
 
 Portfolio: https://stalwart-flan-4233ef.netlify.app/
