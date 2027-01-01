@@ -3,7 +3,7 @@
 **Md. Feroz Khan**  
 Digital Marketing & SEO Specialist | Dhaka, Bangladesh
 
-This repository is a structured showcase of selected digital marketing, SEO, analytics, lead generation, social media, and marketing automation work.
+This repository is a structured showcase of selected digital marketing, SEO, analytics, lead generation, social media, marketing automation, and professional learning.
 
 **Main portfolio:** https://stalwart-flan-4233ef.netlify.app/  
 **Contact:** ferozkhan3500@gmail.com  
@@ -20,6 +20,7 @@ This repository is a structured showcase of selected digital marketing, SEO, ana
 | [Lead Generation](Lead-Generation-Projects/) | Lead capture, qualification, funnel workflows and analysis | Planned |
 | [Social Media Marketing](Social-Media-Marketing/) | Content planning, campaign strategy and social performance | Planned |
 | [Marketing Automation](Marketing-Automation/) | Workflow design, CRM processes, AI-assisted marketing automation | Planned |
+| [Certifications & Training](Certifications-and-Training/) | Online courses, professional learning and job simulations | Initial list added; credential evidence pending verification |
 
 ## Existing Featured Demonstration Projects
 
