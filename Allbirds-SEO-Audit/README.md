@@ -24,7 +24,8 @@ The audit identified opportunities related to:
 - SEO Audit Research
 
 ## Supporting Materials
-- [Visual Evidence](Visual-Evidence/)
+- [Visual Evidence folder](Visual-Evidence/)
+- [Evidence Index and upload checklist](Visual-Evidence/EVIDENCE-INDEX.md)
 
 ## Project Type
 Independent Demonstration Project
