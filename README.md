@@ -1,74 +1,43 @@
-# Professional Digital Marketing & SEO Work Portfolio
+# Md. Feroz Khan — Portfolio Website
 
-**Md. Feroz Khan**  
-Digital Marketing & SEO Specialist | Dhaka, Bangladesh
+## Deployment package
 
-This repository is a structured showcase of selected digital marketing, SEO, analytics, lead generation, social media, marketing automation, and professional learning.
+This is the complete static website folder for Netlify. Deploy the contents of this folder (the `index.html` file and its supporting folders/files), not just the HTML file.
 
-**Main portfolio:** https://stalwart-flan-4233ef.netlify.app/  
-**Contact:** ferozkhan3500@gmail.com  
-**LinkedIn:** https://linkedin.com/in/mr-feroz-khan-b6a2a8107/
+## Theme
 
-> **Evidence and transparency:** Each project is identified as client work, independent demonstration work, or learning exercise. No client relationship, campaign result, ranking improvement, or business outcome is claimed without supporting evidence. Sections marked as planned or in progress are not completed, evidence-backed case studies.
+- Navy: `#071629`
+- Cyan: `#00D9FF`
+- White: `#FFFFFF`
 
-## Portfolio Categories
+## Included sections and work areas
 
-| Area | What it demonstrates | Status |
-|---|---|---|
-| [SEO Projects](SEO-Projects/) | Technical SEO, website audits, keyword research, on-page SEO | Two independent demos documented; original evidence pending |
-| [Analytics & Reporting](Analytics-Projects/) | GA4, Search Console, measurement, dashboards and reporting | Scope and case study frameworks documented; source data pending |
-| [Lead Generation](Lead-Generation-Projects/) | Lead capture, qualification, funnel workflows and analysis | Learning workflow documented; implementation evidence pending |
-| [Social Media Marketing](Social-Media-Marketing/) | Content planning, campaign strategy and social performance | Portfolio framework documented; campaign evidence pending |
-| [Marketing Automation](Marketing-Automation/) | Workflow design, CRM processes, AI-assisted marketing automation | Learning workflow documentation prepared; reproducible evidence pending |
-| [Certifications & Training](Certifications-and-Training/) | Online courses, professional learning and job simulations | Preliminary list added; original credentials pending verification |
+- About, Skills, Experience, Education, Contact
+- SEO Projects: Allbirds independent SEO audit and LeadNest CRM keyword research demo
+- Analytics & Reporting framework
+- Lead Generation learning workflow documentation
+- Social Media Marketing planning framework
+- Marketing Automation learning documentation
+- Certifications & Training preliminary index
 
-## Featured Demonstration Projects
+## Included files
 
-### 1. Allbirds — Independent SEO Audit
-An independent demonstration audit reviewing website performance and SEO opportunities. This is not an official Allbirds engagement.
-- [Audit case study](Allbirds-SEO-Audit/)
-- [Visual evidence index](Allbirds-SEO-Audit/Visual-Evidence/)
+- `Allbirds_SEO_Audit_Case_Study.pdf`
+- `Allbirds_SEO_Audit_Visual_Evidence_Pack.pdf`
+- `Feroz_Khan_Portfolio.pdf`
+- `LeadNest-CRM-SEO-Research/` with 3 infographics, research PDF and source pack ZIP
+- `assets/` with portfolio banner and Allbirds diagnostic charts
+- `google4155fd6d87e59dcc.html` and `BingSiteAuth.xml` verification files
+- `robots.txt` and `sitemap.xml`
 
-### 2. LeadNest CRM — Independent Keyword Research Demo
-A fictional CRM product used for keyword research and SEO content-planning practice. This is not a real client engagement.
-- [Research project](Allbirds-SEO-Audit/LeadNest-CRM-SEO-Research/)
-- [Keyword research visuals folder](Allbirds-SEO-Audit/LeadNest-CRM-SEO-Research/Keyword-Research-Visuals/)
+## Analytics and verification
 
-## Planning and Review Documents
+Existing Google Tag Manager container and GA4 configuration are preserved. Microsoft Clarity is included using the previously supplied project ID. Verify these integrations in their respective dashboards after deployment. Verification files must be tested on the live domain.
 
-- [Portfolio website integration plan](PORTFOLIO-WEBSITE-INTEGRATION-PLAN.md)
-- [Portfolio final review checklist](PORTFOLIO-FINAL-REVIEW-CHECKLIST.md)
+## Accuracy notes
 
-## Tools & Platforms
+Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate entries remain preliminary until original credentials are checked.
 
-Tools are listed as platforms used or referenced in relevant projects; inclusion does not imply certification or endorsement.
+## Deploy
 
-- Google Search Console
-- Google Analytics 4
-- Google Lighthouse and PageSpeed Insights
-- Semrush (for research data where available)
-- Canva and other content/design tools where applicable
-
-## About
-
-I work across digital marketing and SEO, with experience in SEO strategy, keyword research, website audits, social media marketing, lead generation, and marketing-related analytics.
-
-## How to Review This Repository
-
-1. Start with a category folder.
-2. Open a project's README for its scope, methodology, findings, and limitations.
-3. Review supporting reports and evidence files when available.
-4. Check each project's disclosure to understand whether it is client work, an independent demo, or a learning exercise.
-
-## Project Documentation Standards
-
-Every completed case study should include:
-- Objective, scope, and project type
-- Tools, data sources, and audit/research date
-- Methodology and key findings
-- Recommendations separated from implemented changes
-- Screenshots, reports, or other supporting evidence
-- Limitations and a clear disclosure
-
----
-*Repository documentation and structure are in progress. A documented plan or README is not a substitute for original evidence, a completed implementation, or verified results.*
+Upload the extracted `Md_Feroz_Khan_Portfolio` folder to Netlify as a new deploy. After publishing, test the homepage, internal links, PDF downloads, images, sitemap, robots file, Google/Bing verification files and analytics tags.
