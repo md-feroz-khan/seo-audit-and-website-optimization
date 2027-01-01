@@ -2,9 +2,9 @@
 
 This section documents professional learning, online courses, certifications, and job simulations relevant to digital marketing, SEO, analytics, and automation.
 
-## Online Courses
+**Credential status:** The entries below are a preliminary index based on previously supplied course information. Original certificates/completion records must be checked before publishing certificate IDs, credential URLs, or claiming independent verification.
 
-The following course entries are a preliminary list. Certificate details and completion records will be checked against the original credentials before publishing certificate IDs, credential links, or certificate files.
+## Online Courses
 
 | Course | Issuing organisation | Completion |
 |---|---|---|
@@ -12,6 +12,8 @@ The following course entries are a preliminary list. Certificate details and com
 | Optimizing a Website for Google Search | University of California, Davis | November 2026 |
 | Social Media Management | Meta | November 2026 |
 | Introduction to Social Media Marketing | Meta | October 2026 |
+
+Upload original files in [Online-Courses](Online-Courses/).
 
 ## Job Simulations
 
@@ -22,21 +24,17 @@ The following course entries are a preliminary list. Certificate details and com
 | Introduction to Data Science | Commonwealth Bank / Forage | 17 November 2026 |
 | Credit Analysts | Standard Chartered / Forage | 17 November 2026 |
 
-## Credential Evidence
+Upload original files in [Job-Simulations](Job-Simulations/).
 
-Where available, each verified entry may include:
-- Certificate or programme title
+## Credential details to add after checking originals
+
+- Exact certificate or programme title
 - Issuing organisation
 - Issue or completion date
-- Certificate ID
-- Official credential URL
-- Certificate image or PDF
+- Certificate ID, if present
+- Official credential URL, if present
+- Certificate image or PDF, if available
 
-Only verified credential details will be published. Entries without a public credential URL or certificate ID may still be listed when supported by the original certificate or completion record.
+Only verified credential details will be published. Do not invent missing IDs or URLs. Keep personal/account-sensitive information private when uploading files.
 
-## Suggested File Organisation
-
-- `Online-Courses/` — course certificates and supporting records
-- `Job-Simulations/` — job simulation certificates and completion records
-
-*Note: This repository is a professional work portfolio. Course participation and job simulations are presented separately from employment experience and client project results.*
+*Course learning and job simulations are presented separately from employment experience and client project results.*
