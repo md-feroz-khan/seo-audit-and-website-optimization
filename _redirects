@@ -1,0 +1,8 @@
+# Redirect legacy or commonly guessed section URLs to the matching homepage section.
+/about /#about 301!
+/about/ /#about 301!
+/contact /#contact 301!
+/contact/ /#contact 301!
+
+# Some crawlers request sitemap_index.xml; this site uses sitemap.xml.
+/sitemap_index.xml /sitemap.xml 301!
