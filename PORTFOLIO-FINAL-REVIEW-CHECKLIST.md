@@ -15,8 +15,8 @@ This checklist tracks the remaining work before the repository and portfolio web
 
 - [ ] Upload original Allbirds Lighthouse report.
 - [ ] Upload dated Allbirds screenshots and diagnostic evidence.
-- [ ] Upload LeadNest source export and approved visuals.
-- [ ] Upload LeadNest infographic and final research PDF.
+- [x] Upload LeadNest source export and approved visuals.
+- [x] Upload LeadNest infographic and final research PDF.
 - [x] Upload the four supplied online-course certificate images to certificates/online-courses/.
 - [x] Add the four supplied job-simulation certificate images to certificates/job-simulations/ (Forage Resume Writing image still not found).
 - [x] Transcribe course and job-simulation titles, issuers, issue dates, nine credential IDs, and source verification/completion links from the supplied Word records. IT issuer/date/ID details remain unconfirmed.
@@ -25,11 +25,11 @@ This checklist tracks the remaining work before the repository and portfolio web
 ## 3. Project quality review
 
 - [ ] Confirm all numbers have a source, date, and context.
-- [ ] Separate observed findings from hypotheses and recommendations.
-- [ ] Separate recommendations from implemented changes.
+- [x] Separate observed findings from hypotheses and recommendations.
+- [x] Separate recommendations from implemented changes.
 - [ ] Add before/after evidence before claiming improvement.
-- [ ] Label fictional brands and independent demonstrations clearly.
-- [ ] Do not imply an official client relationship where none exists.
+- [x] Label fictional brands and independent demonstrations clearly.
+- [x] Do not imply an official client relationship where none exists.
 
 ## 4. Analytics, lead generation, social, and automation
 
@@ -37,19 +37,19 @@ This checklist tracks the remaining work before the repository and portfolio web
 - [ ] Add reproducible workflow diagrams/configuration where safe.
 - [ ] Add redacted screenshots and test cases.
 - [ ] Document privacy, access, and credential handling.
-- [ ] Publish metrics only when verifiable.
+- [x] Publish metrics only when verifiable.
 
 ## 5. Website integration and release
 
 - [ ] Implement project navigation and detail pages.
 - [x] Implement the 10-image certificate gallery and add the one verified Coursera credential link; other missing IDs/URLs remain explicitly unfilled.
-- [ ] Add GitHub links to relevant pages.
+- [x] Add GitHub links to relevant pages.
 - [ ] Test mobile and desktop layouts.
 - [ ] Check accessibility, performance, and SEO.
 - [ ] Validate sitemap, robots directives, canonical URLs, and indexing.
 - [ ] Verify analytics tags and consent/privacy behavior.
 - [ ] Test all links and downloads on the live deployment.
-- [ ] Create and verify the final website ZIP.
+- [x] Create and verify the final website ZIP.
 
 ## Certificate evidence status
 
