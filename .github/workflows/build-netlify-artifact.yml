@@ -52,11 +52,13 @@ jobs:
           from docx.oxml.ns import qn
           from pathlib import Path
           from urllib.parse import urlsplit, parse_qs, unquote
+          import re
 
           files = [
               Path("certificates/online-courses/Licenses & certifications.docx"),
               Path("certificates/job-simulations/Job Simulation.docx"),
           ]
+          terms = re.compile(r"credential|certificate|issued|expires|google|uc davis|meta|datacom|forage|commonwealth|standard chartered|bank of america|fundamentals|website for google search|social media|resume writing|credit analysts|data science|global market sales|graphics design|office application|openai", re.I)
           for path in files:
               if not path.exists():
                   continue
@@ -68,17 +70,21 @@ jobs:
                       for cell in row.cells:
                           paragraphs.extend(cell.paragraphs)
               for p in paragraphs:
+                  text = p.text.strip() or "".join(t.text or "" for t in p._p.xpath(".//w:t"))
+                  urls = []
                   for h in p._p.xpath(".//w:hyperlink"):
                       rid = h.get(qn("r:id"))
-                      if not rid or rid not in p.part.rels:
-                          continue
-                      rel = p.part.rels[rid]
-                      target = rel.target_ref
-                      query = parse_qs(urlsplit(target).query)
-                      if "url" in query:
-                          target = unquote(query["url"][0])
-                      label = "".join(t.text or "" for t in h.xpath(".//w:t"))
-                      print(f"HYPERLINK: {label} | {target}")
+                      if rid and rid in p.part.rels:
+                          target = p.part.rels[rid].target_ref
+                          query = parse_qs(urlsplit(target).query)
+                          if "url" in query:
+                              target = unquote(query["url"][0])
+                          label = "".join(t.text or "" for t in h.xpath(".//w:t"))
+                          urls.append(f"{label} => {target}")
+                  if (text and terms.search(text) and "@" not in text) or urls:
+                      print(f"PARAGRAPH: {text[:240]}")
+                      for url in urls:
+                          print(f"LINK: {url}")
           PY
       - name: Assemble public website package
         shell: bash
