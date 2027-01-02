@@ -49,8 +49,9 @@ jobs:
           python -m pip install --quiet python-docx
           python - <<'PY'
           from docx import Document
+          from docx.oxml.ns import qn
           from pathlib import Path
-          import re
+          from urllib.parse import urlsplit, parse_qs, unquote
 
           files = [
               Path("certificates/online-courses/Licenses & certifications.docx"),
@@ -61,9 +62,23 @@ jobs:
                   continue
               doc = Document(path)
               print(f"SOURCE: {path.name}")
-              for rid, rel in doc.part.rels.items():
-                  if rel.is_external and "hyperlink" in rel.reltype:
-                      print(f"EXTERNAL_LINK: {rel.target_ref}")
+              paragraphs = list(doc.paragraphs)
+              for table in doc.tables:
+                  for row in table.rows:
+                      for cell in row.cells:
+                          paragraphs.extend(cell.paragraphs)
+              for p in paragraphs:
+                  for h in p._p.xpath(".//w:hyperlink"):
+                      rid = h.get(qn("r:id"))
+                      if not rid or rid not in p.part.rels:
+                          continue
+                      rel = p.part.rels[rid]
+                      target = rel.target_ref
+                      query = parse_qs(urlsplit(target).query)
+                      if "url" in query:
+                          target = unquote(query["url"][0])
+                      label = "".join(t.text or "" for t in h.xpath(".//w:t"))
+                      print(f"HYPERLINK: {label} | {target}")
           PY
       - name: Assemble public website package
         shell: bash
