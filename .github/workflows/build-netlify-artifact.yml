@@ -59,17 +59,67 @@ jobs:
           test -s LeadNest-CRM-SEO-Research/LeadNest_CRM_3_Infographics_SEO_Research.pdf
           test -s LeadNest-CRM-SEO-Research/LeadNest_CRM_3_Infographics_Pack.zip
           test -d certificates
+          # Validate every published certificate image explicitly before packaging.
+          test -s "certificates/online-courses/AI Fundamental.jpg"
+          test -s "certificates/online-courses/SEO.jpeg"
+          test -s "certificates/online-courses/Social Management From Meta.jpeg"
+          test -s "certificates/online-courses/Social Media Marketing from Meta.jpeg"
+          test -s "certificates/job-simulations/Automation AI.png"
+          test -s "certificates/job-simulations/Creadit Analysist from Standard Certerted Bank.jpeg"
+          test -s "certificates/job-simulations/Data Science from Common wealth Bank.jpeg"
+          test -s "certificates/job-simulations/Global Market Sales by Bank of America, completion_certificate-1.png"
+          test -s "certificates/it-certificates/Certificate of Graphics Design & Internet.jpg"
+          test -s "certificates/it-certificates/Certificate of Office Application.jpg"
           cp -a assets LeadNest-CRM-SEO-Research certificates deploy/
           cp -a Allbirds_SEO_Audit_Case_Study.pdf Allbirds_SEO_Audit_Visual_Evidence_Pack.pdf Feroz_Khan_Portfolio.pdf OnPage_Content_Optimization_Report_Dec_2026.pdf deploy/
           # Do not publish editable source documents or the vaccination record.
-          find deploy/certificates -type f \( -iname '*.docx' -o -iname 'README.md' \) -delete
-          find deploy/certificates -type f -iname '*vaccin*' -delete
+          find deploy/certificates -type f \( -iname '*.docx' -o -iname 'README.md' -o -iname '*vaccin*' \) -delete
+          # Check all local HTML href/src references against the assembled website.
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit, unquote
+
+          root = Path("deploy")
+          html = (root / "index.html").read_text(encoding="utf-8")
+          class LocalRefs(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.refs = []
+              def handle_starttag(self, tag, attrs):
+                  for key, value in attrs:
+                      if key in ("href", "src") and value:
+                          self.refs.append(value)
+
+          parser = LocalRefs()
+          parser.feed(html)
+          missing = []
+          for raw in parser.refs:
+              if raw.startswith(("#", "//")):
+                  continue
+              parsed = urlsplit(raw)
+              if parsed.scheme or not parsed.path:
+                  continue
+              path = unquote(parsed.path).lstrip("/")
+              target = root / path if path else root / "index.html"
+              if not target.is_file():
+                  missing.append(raw)
+          if missing:
+              raise SystemExit("Missing local HTML references:\n" + "\n".join(missing))
+          print(f"Local HTML references checked: {len(parser.refs)}; missing: 0")
+          PY
           (cd deploy && zip -qr ../portfolio-netlify-deploy.zip .)
           unzip -t portfolio-netlify-deploy.zip
           # Verify the deploy archive contains the required site entry point and assets.
           unzip -l portfolio-netlify-deploy.zip | grep -F 'index.html'
           unzip -l portfolio-netlify-deploy.zip | grep -F 'assets/feroz-khan-personal-branding-banner.webp'
-          unzip -l portfolio-netlify-deploy.zip | grep -F 'certificates/'
+          unzip -l portfolio-netlify-deploy.zip | grep -F 'certificates/online-courses/AI Fundamental.jpg'
+          unzip -l portfolio-netlify-deploy.zip | grep -F 'certificates/job-simulations/Global Market Sales by Bank of America'
+          unzip -l portfolio-netlify-deploy.zip | grep -F 'certificates/it-certificates/Certificate of Office Application.jpg'
+          if unzip -l portfolio-netlify-deploy.zip | grep -Ei '\.docx|vaccin'; then
+            echo "Private/editable source document unexpectedly included in public deploy ZIP."
+            exit 1
+          fi
       - name: Upload deployment ZIP
         uses: actions/upload-artifact@v4
         with:
