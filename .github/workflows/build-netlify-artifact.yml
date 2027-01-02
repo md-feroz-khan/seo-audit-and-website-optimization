@@ -49,7 +49,6 @@ jobs:
           python -m pip install --quiet python-docx
           python - <<'PY'
           from docx import Document
-          from docx.oxml.ns import qn
           from pathlib import Path
           import re
 
@@ -57,38 +56,14 @@ jobs:
               Path("certificates/online-courses/Licenses & certifications.docx"),
               Path("certificates/job-simulations/Job Simulation.docx"),
           ]
-          terms = re.compile(r"credential|certificate|issued|expires|google|uc davis|meta|datacom|forage|commonwealth|standard chartered|bank of america|fundamentals|website for google search|social media|resume writing|credit analysts|data science|global market sales|graphics design|office application", re.I)
-          allowed_hosts = ("coursera.org", "google.com", "googleusercontent.com", "credly.com", "credential.net", "theforage.com", "forage.com", "skills.google")
-          def extract_paragraph(p):
-              text = p.text.strip() or "".join(t.text or "" for t in p._p.xpath(".//w:t"))
-              urls = []
-              for h in p._p.xpath(".//w:hyperlink"):
-                  rid = h.get(qn("r:id"))
-                  if rid and rid in p.part.rels:
-                      target = p.part.rels[rid].target_ref
-                      if any(host in target.lower() for host in allowed_hosts):
-                          urls.append(target)
-              return text, urls
           for path in files:
               if not path.exists():
                   continue
               doc = Document(path)
-              records = []
-              for p in doc.paragraphs:
-                  records.append(extract_paragraph(p))
-              for table in doc.tables:
-                  for row in table.rows:
-                      for cell in row.cells:
-                          for p in cell.paragraphs:
-                              records.append(extract_paragraph(p))
               print(f"SOURCE: {path.name}")
-              for text, urls in records:
-                  if text and terms.search(text) and "@" not in text:
-                      print(f"RECORD: {text[:320]}")
-                  for url in urls:
-                      print(f"VERIFICATION_URL: {url}")
-                  for match in re.finditer(r"(?:credential|certificate)\s*(?:id|number|no\.?|#)\s*[:#-]?\s*([A-Z0-9][A-Z0-9-]{4,})", text, re.I):
-                      print(f"CREDENTIAL_ID: {match.group(1)}")
+              for rid, rel in doc.part.rels.items():
+                  if rel.is_external and "hyperlink" in rel.reltype:
+                      print(f"EXTERNAL_LINK: {rel.target_ref}")
           PY
       - name: Assemble public website package
         shell: bash
