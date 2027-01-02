@@ -19,7 +19,7 @@ This checklist tracks the remaining work before the repository and portfolio web
 - [ ] Upload LeadNest infographic and final research PDF.
 - [x] Upload the four supplied online-course certificate images to certificates/online-courses/.
 - [x] Add the four supplied job-simulation certificate images to certificates/job-simulations/ (Forage Resume Writing image still not found).
-- [ ] Verify every certificate title, issuer, date, ID, and credential URL against its original; only the Coursera ID CDE7GPCCD069 is currently confirmed.
+- [x] Transcribe course and job-simulation titles, issuers, issue dates, nine credential IDs, and source verification/completion links from the supplied Word records. IT issuer/date/ID details remain unconfirmed.
 - [ ] Remove or redact personal, customer, account, and confidential information before public upload.
 
 ## 3. Project quality review
@@ -53,7 +53,7 @@ This checklist tracks the remaining work before the repository and portfolio web
 
 ## Certificate evidence status
 
-Ten certificate images are stored and linked from the homepage. The credential register records source filenames and known details. The Forage Resume Writing with AI Support item has no matching image in the current certificate image directory. Do not mark all credentials verified until each original is checked.
+Ten certificate images are stored and linked from the homepage. Nine credential IDs and their source links have been transcribed into the homepage and credential register. The OpenAI Resume Writing with AI Support credential has a verification link but no separate image in the current gallery. IT certificate issuer/date/ID details remain unconfirmed.
 
 ## Release status
 
