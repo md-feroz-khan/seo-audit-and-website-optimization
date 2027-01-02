@@ -37,7 +37,7 @@ Existing Google Tag Manager container and GA4 configuration are preserved. Micro
 
 ## Accuracy notes
 
-Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate images are supplied evidence. The Meta Introduction to Social Media Marketing credential has verified Coursera ID CDE7GPCCD069 and a verification link in the homepage gallery. Other IDs/URLs are not shown unless supplied and checked. The vaccination record is not part of the public website gallery.
+Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. The homepage gallery displays 10 certificate images. The credential register now records nine IDs and their source verification/completion links across Google, UC Davis, Meta, Bank of America, Standard Chartered, Commonwealth Bank, OpenAI, and Datacom. IT certificate issuer/date/ID details remain unconfirmed. The vaccination record is not part of the public website gallery.
 
 ## Automated package validation
 
