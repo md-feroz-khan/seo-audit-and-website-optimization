@@ -49,6 +49,7 @@ jobs:
           python -m pip install --quiet python-docx
           python - <<'PY'
           from docx import Document
+          from docx.oxml.ns import qn
           from pathlib import Path
           import re
 
@@ -56,31 +57,38 @@ jobs:
               Path("certificates/online-courses/Licenses & certifications.docx"),
               Path("certificates/job-simulations/Job Simulation.docx"),
           ]
+          terms = re.compile(r"credential|certificate|issued|expires|google|uc davis|meta|datacom|forage|commonwealth|standard chartered|bank of america|fundamentals|website for google search|social media|resume writing|credit analysts|data science|global market sales|graphics design|office application", re.I)
           allowed_hosts = ("coursera.org", "google.com", "googleusercontent.com", "credly.com", "credential.net", "theforage.com", "forage.com", "skills.google")
+          def extract_paragraph(p):
+              text = p.text.strip() or "".join(t.text or "" for t in p._p.xpath(".//w:t"))
+              urls = []
+              for h in p._p.xpath(".//w:hyperlink"):
+                  rid = h.get(qn("r:id"))
+                  if rid and rid in p.part.rels:
+                      target = p.part.rels[rid].target_ref
+                      if any(host in target.lower() for host in allowed_hosts):
+                          urls.append(target)
+              return text, urls
           for path in files:
               if not path.exists():
                   continue
               doc = Document(path)
-              lines = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+              records = []
+              for p in doc.paragraphs:
+                  records.append(extract_paragraph(p))
               for table in doc.tables:
                   for row in table.rows:
                       for cell in row.cells:
-                          if cell.text.strip():
-                              lines.append(cell.text.strip())
+                          for p in cell.paragraphs:
+                              records.append(extract_paragraph(p))
               print(f"SOURCE: {path.name}")
-              seen = set()
-              for line in lines:
-                  for url in re.findall(r"https?://[^\s<>]+", line):
-                      url = url.rstrip(".,);]")
-                      if any(host in url.lower() for host in allowed_hosts) and url not in seen:
-                          print(f"VERIFICATION_URL: {url}")
-                          seen.add(url)
-                  match = re.search(r"(?:credential|certificate)\s*(?:id|number|no\.?|#)\s*[:#-]?\s*([A-Z0-9][A-Z0-9-]{4,})", line, re.I)
-                  if match:
+              for text, urls in records:
+                  if text and terms.search(text) and "@" not in text:
+                      print(f"RECORD: {text[:320]}")
+                  for url in urls:
+                      print(f"VERIFICATION_URL: {url}")
+                  for match in re.finditer(r"(?:credential|certificate)\s*(?:id|number|no\.?|#)\s*[:#-]?\s*([A-Z0-9][A-Z0-9-]{4,})", text, re.I):
                       print(f"CREDENTIAL_ID: {match.group(1)}")
-                  if re.search(r"(?:issue date|issued|completion date|completed)", line, re.I):
-                      if re.search(r"\b(?:20\d{2}|\d{1,2}[/-]\d{1,2}[/-]20\d{2}|[A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})\b", line):
-                          print(f"DATE: {line[:240]}")
           PY
       - name: Assemble public website package
         shell: bash
