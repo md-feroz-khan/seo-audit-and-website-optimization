@@ -16,6 +16,21 @@ on:
       - 'BingSiteAuth.xml'
       - 'google4155fd6d87e59dcc.html'
       - '.github/workflows/build-netlify-artifact.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'certificates/**'
+      - 'LeadNest-CRM-SEO-Research/**'
+      - '*.pdf'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - '_redirects'
+      - 'BingSiteAuth.xml'
+      - 'google4155fd6d87e59dcc.html'
+      - '.github/workflows/build-netlify-artifact.yml'
   workflow_dispatch:
 
 permissions:
