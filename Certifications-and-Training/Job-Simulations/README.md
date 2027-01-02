@@ -1,15 +1,7 @@
 # Job Simulations
 
-Upload verified job simulation certificates and completion records in this folder.
+The canonical job-simulation certificate images are stored in [certificates/job-simulations/](../../certificates/job-simulations/).
 
-## Suggested file naming
+The current image directory contains certificates for Datacom Automation AI Accelerator, Commonwealth Bank Introduction to Data Science, Standard Chartered Credit Analysts, and Bank of America Global Market Sales. The supplied portfolio also lists Forage Resume Writing with AI Support, but a separate image was not found in the current directory.
 
-Use clear names such as:
-- `Datacom-Automation-AI-Accelerator.pdf`
-- `Forage-Resume-Writing-with-AI-Support.pdf`
-- `Commonwealth-Bank-Introduction-to-Data-Science.pdf`
-- `Standard-Chartered-Credit-Analysts.pdf`
-
-Before uploading, check that each file belongs to the programme named and that personal or account-sensitive information is not unintentionally exposed.
-
-Programme details, issuing organisation, completion date, credential URL, and any certificate ID should be transcribed from the original completion record and verified before being added to the main index.
+Add credential IDs and official verification URLs only after checking the original completion records. See the [credential register](../../certificates/CREDENTIAL-REGISTER.md).
