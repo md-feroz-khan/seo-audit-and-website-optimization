@@ -73,7 +73,7 @@ jobs:
           cp -a assets LeadNest-CRM-SEO-Research certificates deploy/
           cp -a Allbirds_SEO_Audit_Case_Study.pdf Allbirds_SEO_Audit_Visual_Evidence_Pack.pdf Feroz_Khan_Portfolio.pdf OnPage_Content_Optimization_Report_Dec_2026.pdf deploy/
           # Do not publish editable source documents or the vaccination record.
-          find deploy/certificates -type f \( -iname '*.docx' -o -iname 'README.md' -o -iname '*vaccin*' \) -delete
+          find deploy/certificates -type f \( -iname '*.docx' -o -iname '*.md' -o -iname '*vaccin*' \) -delete
           # Check all local HTML href/src references against the assembled website.
           python3 - <<'PY'
           from html.parser import HTMLParser
