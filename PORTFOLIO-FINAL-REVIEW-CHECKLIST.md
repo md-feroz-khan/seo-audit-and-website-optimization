@@ -17,9 +17,9 @@ This checklist tracks the remaining work before the repository and portfolio web
 - [ ] Upload dated Allbirds screenshots and diagnostic evidence.
 - [ ] Upload LeadNest source export and approved visuals.
 - [ ] Upload LeadNest infographic and final research PDF.
-- [ ] Upload original online course certificates.
-- [ ] Upload job simulation certificates/completion records.
-- [ ] Verify certificate titles, issuers, dates, IDs, and credential URLs against originals.
+- [x] Upload the four supplied online-course certificate images to certificates/online-courses/.
+- [x] Add the four supplied job-simulation certificate images to certificates/job-simulations/ (Forage Resume Writing image still not found).
+- [ ] Verify every certificate title, issuer, date, ID, and credential URL against its original; only the Coursera ID CDE7GPCCD069 is currently confirmed.
 - [ ] Remove or redact personal, customer, account, and confidential information before public upload.
 
 ## 3. Project quality review
@@ -42,7 +42,7 @@ This checklist tracks the remaining work before the repository and portfolio web
 ## 5. Website integration and release
 
 - [ ] Implement project navigation and detail pages.
-- [ ] Implement certificate gallery with verified credential links.
+- [x] Implement the 10-image certificate gallery and add the one verified Coursera credential link; other missing IDs/URLs remain explicitly unfilled.
 - [ ] Add GitHub links to relevant pages.
 - [ ] Test mobile and desktop layouts.
 - [ ] Check accessibility, performance, and SEO.
@@ -50,6 +50,10 @@ This checklist tracks the remaining work before the repository and portfolio web
 - [ ] Verify analytics tags and consent/privacy behavior.
 - [ ] Test all links and downloads on the live deployment.
 - [ ] Create and verify the final website ZIP.
+
+## Certificate evidence status
+
+Ten certificate images are stored and linked from the homepage. The credential register records source filenames and known details. The Forage Resume Writing with AI Support item has no matching image in the current certificate image directory. Do not mark all credentials verified until each original is checked.
 
 ## Release status
 
