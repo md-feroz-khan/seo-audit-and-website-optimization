@@ -1,40 +1,13 @@
 # Certifications & Training
 
-This section documents professional learning, online courses, certifications, and job simulations relevant to digital marketing, SEO, analytics, and automation.
+The canonical certificate image files are stored in [certificates/](../certificates/). The homepage gallery displays the 10 supplied certificate images and the credential details available from the reviewed records.
 
-**Credential status:** The entries below are a preliminary index based on previously supplied course information. Original certificates/completion records must be checked before publishing certificate IDs, credential URLs, or claiming independent verification.
+See the [Certificate and Credential Register](../certificates/CREDENTIAL-REGISTER.md) for image filenames, issue dates where supplied, and verification status.
 
-## Online Courses
+## Verified credential link
 
-| Course | Issuing organisation | Completion |
-|---|---|---|
-| AI Fundamentals | Google | November 2026 |
-| Optimizing a Website for Google Search | University of California, Davis | November 2026 |
-| Social Media Management | Meta | November 2026 |
-| Introduction to Social Media Marketing | Meta | October 2026 |
+- Meta — Introduction to Social Media Marketing (Coursera)
+- Credential ID: CDE7GPCCD069
+- [Verify on Coursera](https://coursera.org/verify/CDE7GPCCD069)
 
-Upload original files in [Online-Courses](Online-Courses/).
-
-## Job Simulations
-
-| Job simulation | Organisation / platform | Completion |
-|---|---|---|
-| Automation AI Accelerator: From Co-pilot to Autonomous Agent | Datacom | November 2026 |
-| Resume Writing with AI Support | Forage | November 2026 |
-| Introduction to Data Science | Commonwealth Bank / Forage | 17 November 2026 |
-| Credit Analysts | Standard Chartered / Forage | 17 November 2026 |
-
-Upload original files in [Job-Simulations](Job-Simulations/).
-
-## Credential details to add after checking originals
-
-- Exact certificate or programme title
-- Issuing organisation
-- Issue or completion date
-- Certificate ID, if present
-- Official credential URL, if present
-- Certificate image or PDF, if available
-
-Only verified credential details will be published. Do not invent missing IDs or URLs. Keep personal/account-sensitive information private when uploading files.
-
-*Course learning and job simulations are presented separately from employment experience and client project results.*
+Other credential IDs or verification URLs are intentionally omitted where they were not present in the reviewed source records. The Forage Resume Writing with AI Support entry is listed in the supplied portfolio information, but a separate certificate image was not found in the current certificate image directory.
