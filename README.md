@@ -18,7 +18,7 @@ This is the complete static website folder for Netlify. Deploy the contents of t
 - Lead Generation learning workflow documentation
 - Social Media Marketing planning framework
 - Marketing Automation learning documentation
-- Certifications & Training preliminary index
+- Responsive certificate gallery with 10 original certificate images and a verified Coursera credential link
 
 ## Included files
 
@@ -27,7 +27,7 @@ This is the complete static website folder for Netlify. Deploy the contents of t
 - `Feroz_Khan_Portfolio.pdf`
 - `LeadNest-CRM-SEO-Research/` with 3 infographics, research PDF and source pack ZIP
 - `assets/` with portfolio banner and Allbirds diagnostic charts
-- `certificates/` with supplied IT, online-course and job-simulation certificate images plus the original Word source documents
+- `certificates/` with 10 supplied certificate images, original source records, and CREDENTIAL-REGISTER.md documenting available verification metadata
 - `google4155fd6d87e59dcc.html` and `BingSiteAuth.xml` verification files
 - `robots.txt` and `sitemap.xml`
 
@@ -37,7 +37,11 @@ Existing Google Tag Manager container and GA4 configuration are preserved. Micro
 
 ## Accuracy notes
 
-Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate images are supplied evidence; credential IDs and verification URLs are not shown unless provided and verified. The vaccination record is not part of the public website gallery.
+Allbirds is an independent public-diagnostic demonstration, not an official client engagement. LeadNest CRM is fictional. Analytics, lead generation, social media and automation work areas include documented frameworks and/or learning exercises; do not represent them as completed client case studies or verified results. Certificate images are supplied evidence. The Meta Introduction to Social Media Marketing credential has verified Coursera ID CDE7GPCCD069 and a verification link in the homepage gallery. Other IDs/URLs are not shown unless supplied and checked. The vaccination record is not part of the public website gallery.
+
+## Automated package validation
+
+The build-netlify-artifact.yml workflow validates the required website assets and all 10 certificate images, checks local HTML references, tests ZIP integrity, and excludes editable Word documents, Markdown working notes and vaccination-related files from the public deploy ZIP. The obsolete extraction workflow has been removed.
 
 ## Deploy
 
