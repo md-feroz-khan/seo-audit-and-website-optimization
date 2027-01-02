@@ -1,7 +1,10 @@
 # Online Courses
 
-The canonical original course certificate images are stored in [certificates/online-courses/](../../certificates/online-courses/).
+The original course certificate images are stored in [certificates/online-courses/](../../certificates/online-courses/).
 
-The verified credential record currently available is Meta's Introduction to Social Media Marketing: [Coursera verification](https://coursera.org/verify/CDE7GPCCD069), ID CDE7GPCCD069.
+- Google — AI Fundamentals · Nov 2026 · Credential ID 14LU1HJ701Z8 · [Coursera credential record](https://www.coursera.org/account/accomplishments/records/14LU1HJ701Z8)
+- University of California, Davis — Optimizing a Website for Google Search · Nov 2026 · Credential ID MIL8WW04JZIY · [Coursera credential record](https://www.coursera.org/account/accomplishments/records/MIL8WW04JZIY)
+- Meta — Social Media Management · Nov 2026 · Credential ID BVWNT7KKTAPY · [Coursera credential record](https://www.coursera.org/account/accomplishments/records/BVWNT7KKTAPY)
+- Meta — Introduction to Social Media Marketing · Oct 2026 · Credential ID CDE7GPCCD069 · [Coursera verification](https://www.coursera.org/account/accomplishments/verify/CDE7GPCCD069)
 
-For the remaining course entries, publish credential IDs and URLs only after checking the original certificates. See the [credential register](../../certificates/CREDENTIAL-REGISTER.md).
+The IDs and URLs above were transcribed from the supplied Licenses & certifications.docx source record. See the [full credential register](../../certificates/CREDENTIAL-REGISTER.md).
